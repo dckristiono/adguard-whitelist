@@ -63,3 +63,4 @@
 ||gw.zamcs.com^
 ||gw.zamcs.com^
 ||app.ppgkemenag.com^
+||cekbansos.kemensos.go.id^
